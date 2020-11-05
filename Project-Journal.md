@@ -1,1 +1,0 @@
-Project journal stuff here

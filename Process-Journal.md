@@ -1,7 +1,7 @@
 # November 11th, 2020 @ 6:15 PM; The First Step:
 Unlike my previous Deathmatch map, Miniature Tribbles, I instantly knew what I wanted to do with this singleplayer map, "The Corrupted Realm". This would be a dark, somewhat spooky map with an interesting backstory, which can be read about in the manifesto. The first aspects I needed to think about were the enemy types, the areas, and the map flow, for which I used a bubble diagram.
 
-The enemy types are as follows:
+## The enemy types are as follows:
 * Ranged:
 >The ranged enemies used will mostly be the entity, "monster_army". They are able to move around and shoot the player with a shotgun. There will also be the "monster_wizard" entity, which will be able to fly around the player and shoot from above.
 * Melee:
@@ -11,19 +11,19 @@ The enemy types are as follows:
 * Heavy:
 >The heavy enemies will be the entities, "monster_ogre" and "monster_shambler". The ogre will show up multiple times as they are well balanced as heavies, and are easier to take on than the shambler. The shambler will only show up once in the level, as they are quite difficult.
 
-The areas are as follows:
-* 1. Castle Dungeon:
+## The areas are as follows:
+* 1) Castle Dungeon:
 >The first area will be a castle dungeon. It is here that the player begins as their first main goal is to escape the castle. Once they leave their cell, they will encounter easy enemies.
-* 2. Castle Bottom Floor:
+* 2) Castle Bottom Floor:
 >The dungeon is underground, so naturally, the area the player finds themselves in after leaving the dungeon is the bottom floor of the castle. There will be some more swarmers and melee enemies here and a key that will open a door to the next area.
-* 3. Castle Main Floor:
+* 3) Castle Main Floor:
 >Once the player has found the key to the main floor door up the stairs, they will enter the Main Floor area. This area will be larger than the previous two and will lead the player to the top floor. The reason this leads to the top floor is that the main door has been blocked off by debris. The player must find the key to the top floor. There will be some ranged, melee, and swarmer enemies here.
-* 4. Castle Top Floor:
+* 4) Castle Top Floor:
 >This area will be the final zone in the castle. There will be some more melee and ranged enemies here. The player will find a broken window that they will be able to jump out of and land in the moat, leading to the next area.
-* 5. Drawbridge/Moat:
+* 5) Drawbridge/Moat:
 >This area will start with the player in the moat and they must find a way up to the small balcony surrounding the castle. They must avoid/kill fish swarmers while doing this. Once they are on the balcony, they will have to lower the drawbridge and fight a shambler heavy. There will be ample cover for the player.
-* 6. City Street:
+* 6) City Street:
 >Once the player has crossed the drawbridge, they will have to explore the street and defend themselves from all types of enemies until they reach the realm exit which will be a teleporter.
-* 7. Final Area/Level End:
+* 7) Final Area/Level End:
 >Here the player will have to solve a simple puzzle to open the gate to the teleporter. There will also be some heavy and melee enemies. Once they reach the teleporter, the level ends.
 

@@ -27,3 +27,6 @@ Unlike my previous Deathmatch map, Miniature Tribbles, I instantly knew what I w
 7) Final Area/Level End:
 >Here the player will have to solve a simple puzzle to open the gate to the teleporter. There will also be some heavy and melee enemies. Once they reach the teleporter, the level ends.
 
+## Bubble Diagram Describing Level Flow:
+![Bubble Diagram](https://github.com/Sebp23/corrupt-realm-project/blob/main/images/Corrupted%20Realm%20Project%20Bubble%20Diagram.png)
+

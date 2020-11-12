@@ -3,5 +3,5 @@ Unlike my previous Deathmatch map, Miniature Tribbles, I instantly knew what I w
 
 The enemy types are as follows:
 * Ranged
-** The ranged enemies used will mostly be the entity, "monster_army". They are able to move around and shoot the player with a shotgun. There will also be the "monster_wizard" entity, which will be able to fly around the player and shoot from above.
+> * The ranged enemies used will mostly be the entity, "monster_army". They are able to move around and shoot the player with a shotgun. There will also be the "monster_wizard" entity, which will be able to fly around the player and shoot from above.
 * Melee:

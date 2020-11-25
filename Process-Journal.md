@@ -30,3 +30,6 @@ Unlike my previous Deathmatch map, Miniature Tribbles, I instantly knew what I w
 ## Bubble Diagram Describing Level Flow:
 ![Bubble Diagram](https://github.com/Sebp23/corrupt-realm-project/blob/main/images/Corrupted%20Realm%20Project%20Bubble%20Diagram.png)
 
+# November 24th, 2020 @ 6:55 PM; Topdown Maps:
+With the completion of the bubble diagram and the descriptions of each area, the next step was the more in-depth, top-down maps of each area. While they are still a work in progress, there are currently three topdown maps available to see [here](https://github.com/Sebp23/corrupt-realm-project/wiki/Topdown-and-Gameplay-Walkthrough).
+

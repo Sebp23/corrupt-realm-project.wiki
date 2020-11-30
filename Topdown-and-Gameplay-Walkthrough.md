@@ -4,6 +4,12 @@
 ## Area 2: Castle Bottom Floor
 ![Castle Bottom Floor Topdown View](https://github.com/Sebp23/corrupt-realm-project/blob/main/images/TopdownMaps/AreaTwoTopdown.png)
 
+## Area 3: Castle Main Floor
+![Castle Main Floor Topdown View](https://github.com/Sebp23/corrupt-realm-project/blob/main/images/TopdownMaps/AreaThreeTopdown.png)
+
+## Area 4: Castle Top Floor
+![Castle Top Floor Topdown View](https://github.com/Sebp23/corrupt-realm-project/blob/main/images/TopdownMaps/AreaFourTopdown.png)
+
 ## Area 5: Drawbridge/Moat
 ![Drawbridge/Moat Topdown View](https://github.com/Sebp23/corrupt-realm-project/blob/main/images/TopdownMaps/AreaFiveTopdown.png)
 

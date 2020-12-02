@@ -1,5 +1,5 @@
 ## The Details:
-* How many Quake units tall and wide is your player?\
+* How many Quake units tall and wide is your player?
   * 32 units wide, 56 units tall
 * How many Quake units for your narrowest path you want to use?
   * 64 units

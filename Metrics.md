@@ -1,6 +1,6 @@
 ## The Details:
 
-**`Edit: Changed the length of long hallway/big room from 768 to 1280 units`**
+**`Edit: Changed the length of long hallway/big room from 768 to 1312 units`**
 
 * How many Quake units tall and wide is your player?
   * 32 units wide, 56 units tall
@@ -29,7 +29,7 @@
 * How long is a short hallway/small room?
   * 448 units
 * How long is a long hallway/big room?
-  * 1280 units
+  * 1312 units
 
 ## Demonstration Video:
 [![Single-Player Quake Map Test Level: The Corrupt Realm](https://github.com/Sebp23/corrupt-realm-project/blob/main/images/TestLevVid.png)](https://youtu.be/IOipfVnuCPY)

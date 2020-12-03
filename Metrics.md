@@ -1,5 +1,7 @@
 ## The Details:
 
+**`NOTICE: Metrics are in the process of being completely reworked. This page is currently not accurate and is a WIP`**
+
 **`Edit: Changed the length of long hallway/big room from 768 to 1312 units`**
 
 * How many Quake units tall and wide is your player?

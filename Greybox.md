@@ -5,7 +5,8 @@ The following video is a showcase of the greybox that allows me to shape out the
 
 **`Follow Up:`** I have successfully resized/reshaped the greybox to fit within the bounds. For the new walkthrough of the greybox, see the second video below.
 
-## Videos: 
+## Greybox Showcase Part 1:
 [![Single-Player Quake Map Greybox Part 1: The Corrupt Realm](https://github.com/Sebp23/corrupt-realm-project/blob/main/images/GreyboxVidThumb.png)](https://youtu.be/knbmqVVh6DA)
 
+## Greybox Showcase Part 2:
 [![Single-Player Quake Map Greybox Part 2: The Corrupt Realm](https://github.com/Sebp23/corrupt-realm-project/blob/main/images/GreyboxVidThumb2.png)](https://youtu.be/P-TEWjgnCc4)

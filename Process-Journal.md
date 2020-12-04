@@ -33,3 +33,12 @@ Unlike my previous Deathmatch map, Miniature Tribbles, I instantly knew what I w
 # November 24th, 2020 @ 6:55 PM; Topdown Maps:
 With the completion of the bubble diagram and the descriptions of each area, the next step was the more in-depth, top-down maps of each area. While they are still a work in progress, there are currently three topdown maps available to see [here](https://github.com/Sebp23/corrupt-realm-project/wiki/Topdown-and-Gameplay-Walkthrough).
 
+# December 3rd, 2020 @ 6:29 PM; Test Gym and Greybox
+Now that the top-down maps have been completed, it was time for me to start working on the test gym and the greybox of the level. The test gym allowed me to plan out the metrics of the map before I began. However, as soon as I started working on the greybox, I realized that I wanted the scale of the level to be much larger, so I sort of scrapped the metrics and went with what felt right.
+
+The consequence of this, however, was that I quickly went outside the allowed unit bounds of the editor (Trenchbroom). My first idea was to make the map in the original scale that I was using before I found out it was too big and then scale it all down to fit. The issue with this was that I did not realize that entities (such as player, enemies, and items) could not be scaled down from their original size. This quickly became an issue.
+
+Fortunately, I was able to fix the entire problem simply by resizing pieces of the map and combining areas 6 and 7 to make it all fit in its original scale. This does mean, however, that the topdown maps posted for Area 1, 6, and 7 are no longer accurate, but I will work on making new versions for the future.
+
+If you would like to learn more about this process, check out the [Greybox Page here](https://github.com/Sebp23/corrupt-realm-project/wiki/Greybox)
+

@@ -9,3 +9,6 @@ One thing I am proud of was how I managed the placement of the Shambler. Due to 
 1. The Shambler meets the player at the end of the bridge
 
 ![Shambler Behavior](https://github.com/Sebp23/corrupt-realm-project/blob/main/images/shamblerbehavior.png)
+
+## Video Showcase:
+[![Single-Player Quake Map Gameplay: The Corrupt Realm](https://github.com/Sebp23/corrupt-realm-project/blob/main/images/GameplayThumb.png)](https://youtu.be/X-bxXMGZ8LU)

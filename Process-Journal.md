@@ -42,3 +42,5 @@ Fortunately, I was able to fix the entire problem simply by resizing pieces of t
 
 If you would like to learn more about this process, check out the [Greybox Page here](https://github.com/Sebp23/corrupt-realm-project/wiki/Greybox)
 
+# December 10, 2020 @ 10:09 PM; Gameplay
+With the completion of the greybox and fundamental aspects of the map, it was time to add the gameplay, specifically combat and cover. With this update, enemy entities, health/ammo/armor pickups, and basic cover have been added to the map in the form of pillars and crates. Of course, these are all liable to change over future updates, and likely will after the first playtest, but for now the first pieces of gameplay have been established. To learn more about the gameplay process, check out the [Gameplay Page here](https://github.com/Sebp23/corrupt-realm-project/wiki/Gameplay)

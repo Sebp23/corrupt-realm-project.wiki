@@ -1,5 +1,3 @@
-**`A Quick Note: Well, this entire project was certainly an interesting one for me. It's helped me discover that level design is one of my weaker points when it comes to game development. This project has shown me that it's specifically the architectural details that I struggle with. My creativity tends to show itself in different ways, such as narrative or mechanic and concept design. I suppose it makes sense, considering I had similar struggles with this project as I have while trying to make something in creative mode in Minecraft. What is very productive about this, however, is I can see now where I need more practice. This project, although somewhat tedious at times, has been and will continue to be very rewarding for me. All that I need to do now is improve from what I learned during this project, and continue to practice my skills in designing levels.`**
-
 # The Process
 
 ## The Custom Wad:

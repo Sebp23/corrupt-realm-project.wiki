@@ -46,7 +46,7 @@ If you would like to learn more about this process, check out the [Greybox Page 
 With the completion of the greybox and fundamental aspects of the map, it was time to add the gameplay, specifically combat and cover. With this update, enemy entities, health/ammo/armor pickups, and basic cover have been added to the map in the form of pillars and crates. Of course, these are all liable to change over future updates, and likely will after the first playtest, but for now the first pieces of gameplay have been established. To learn more about the gameplay process, check out the [Gameplay Page here](https://github.com/Sebp23/corrupt-realm-project/wiki/Gameplay)
 
 # December 15, 2020 @ 11:08 AM; First Playtest
-Since the gameplay fundamentals were complete, it was time to playtest. I managed to get three people to playtest the map for me and fill out a survey. The main theme from the playtests was to add some more cover, and make the flow/path slightly more obvious for the player. Here are their responses:
+Since the gameplay fundamentals were complete, it was time to playtest. I managed to get three people to playtest the map for me and fill out a survey. The main theme from the playtests was to add some more cover, and make the flow/path slightly more obvious for the player. Here are their responses (link in image below:
 [![First Playtest PDF](https://github.com/Sebp23/corrupt-realm-project/blob/main/images/PlaytestOneThumb.png)](https://github.com/Sebp23/corrupt-realm-project/blob/main/images/CorruptRealmPlaytestOne.pdf)
 
 # December 16th, 2020 @ 5:14 PM; Texturing and Lighting
@@ -55,3 +55,7 @@ After reading through the results of the first playtest, and making some necessa
 Below are some screenshots of the textured and lit map:
 ![Main Floor](https://github.com/Sebp23/corrupt-realm-project/blob/main/images/CorruptRealm_Main.png)
 ![Dungeon](https://github.com/Sebp23/corrupt-realm-project/blob/main/images/CorruptRealm_Dungeon.png)
+
+# December 17th, 2020 @ 4:40 PM; Second Playtest
+With the texturing/lighting complete, and edits/polishes made, it was time for the second round of playtesting. For the sake of data consistency, I gave this map to the same people who playtested it in the previous round. It was clear, from this round, that there were some significant improvements, as every category saw an increase in its rating. You can find more info about this in the Playtesting page on this wiki (link in image below):
+[![Second Playtest PDF](https://github.com/Sebp23/corrupt-realm-project/blob/main/images/Playtest2Thumb.png)](https://github.com/Sebp23/corrupt-realm-project/blob/main/images/CorruptRealmPlaytest2.pdf)

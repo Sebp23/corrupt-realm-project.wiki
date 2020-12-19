@@ -59,3 +59,8 @@ Below are some screenshots of the textured and lit map:
 # December 17th, 2020 @ 4:40 PM; Second Playtest
 With the texturing/lighting complete, and edits/polishes made, it was time for the second round of playtesting. For the sake of data consistency, I gave this map to the same people who playtested it in the previous round. It was clear, from this round, that there were some significant improvements, as every category saw an increase in its rating. You can find more info about this in the [Playtesting wiki page](https://github.com/Sebp23/corrupt-realm-project/wiki/Playtesting) (pdf link in image below):
 [![Second Playtest PDF](https://github.com/Sebp23/corrupt-realm-project/blob/main/images/Playtest2Thumb.png)](https://github.com/Sebp23/corrupt-realm-project/blob/main/images/CorruptRealmPlaytest2.pdf)
+
+# December 19th, 2020 @ 5:51 PM; The Walkthrough
+With both playtest rounds completed, and the necessary changes made, I was ready to make the first full walkthrough of the map. To learn more about this, check out the [Walkthrough wiki page](https://github.com/Sebp23/corrupt-realm-project/wiki/Final-Map-Walkthrough) where you can read about my experience during this process. Below is the walkthrough video:
+
+[![The Corrupt Realm Walkthrough](https://github.com/Sebp23/corrupt-realm-project/blob/main/images/QuakeWalkthroughThumb.png)](https://youtu.be/TjHrd92saxE)

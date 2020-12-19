@@ -48,3 +48,10 @@ With the completion of the greybox and fundamental aspects of the map, it was ti
 # December 15, 2020 @ 11:08 AM; First Playtest
 Since the gameplay fundamentals were complete, it was time to playtest. I managed to get three people to playtest the map for me and fill out a survey. The main theme from the playtests was to add some more cover, and make the flow/path slightly more obvious for the player. Here are their responses:
 [![First Playtest PDF](https://github.com/Sebp23/corrupt-realm-project/blob/main/images/PlaytestOneThumb.png)](https://github.com/Sebp23/corrupt-realm-project/blob/main/images/CorruptRealmPlaytestOne.pdf)
+
+# December 16th, 2020 @ 5:14 PM; Texturing and Lighting
+After reading through the results of the first playtest, and making some necessary edits to the map, it was time to begin the process of texturing and lighting the map. This was a tough process. Overall, it took a very long time and felt somewhat tedious. However, it paid off in the end, as it gave so much more life to the map. Although it was exhausting, I learned a lot from the process.
+
+Below are some screenshots of the textured and lit map:
+![Main Floor](https://github.com/Sebp23/corrupt-realm-project/blob/main/images/CorruptRealm_Main.png)
+![Dungeon](https://github.com/Sebp23/corrupt-realm-project/blob/main/images/CorruptRealm_Dungeon.png)

@@ -1,3 +1,5 @@
+**``Note: There have been edits to the maps since the creation of this page. This page is a WIP.``**
+
 ## Area 1: Castle Dungeon
 ![Castle Dungeon Topdown View](https://github.com/Sebp23/corrupt-realm-project/blob/main/images/TopdownMaps/AreaOneTopdown.png)
 

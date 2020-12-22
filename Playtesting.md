@@ -1,4 +1,4 @@
-With the gameplay basics complete, it's time to start playtesting. I am mainly looking to see how players react to the layout, how they feel about the pacing of the level, and how well they were immersed in the map. I am also trying to gauge (on a smaller rating scale) how engaged they were with the level.
+With the gameplay basics complete, it's time to start playtesting. I am mainly looking to see how players react to the layout, how they feel about the pacing of the level, and how well they were immersed in the map. I am also trying to gauge (on a smaller rating scale) how engaged they were with the level. To see the specifics of the results, click the images. They will take you to PDFs of the surveys.
 
 # Playtest 1 (12/10/2020):
 **Main Takeaways:**

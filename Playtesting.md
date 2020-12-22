@@ -2,6 +2,7 @@ With the gameplay basics complete, it's time to start playtesting. I am mainly l
 
 # Playtest 1 (12/10/2020):
 _Click image to see survey specifics_
+
 **Main Takeaways:**
 * Add some more cover, especially in larger areas
 * Add more clear landmarks to the layout, to prevent players from getting lost
@@ -11,6 +12,7 @@ _Click image to see survey specifics_
 
 # Playtest 2 (12/17/2020):
 _Click image to see survey specifics_
+
 **Main Takeaways:**
 * Add some more cover for the Shambler fight
 * Edit some lighting around buttons to improve contrast and make it easier to see
